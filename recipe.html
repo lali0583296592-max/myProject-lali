@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Recipe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+    <h2 id="recipeTitle">Recipe Title</h2>
+
+    <div class="row">
+        <h3>Ingredients:</h3>
+        <div id="ingredients" class="row"></div>
+    </div>
+
+    <div class="row">
+        <h3>Steps:</h3>
+        <div id="steps" class="row"></div>
+    </div>
+
+    <div class="row">
+        <button onclick="startReading()">Play</button>
+        <button onclick="stopReading()">Stop</button>
+        <button onclick="continueReading()">Continue</button>
+    </div>
+
+    <div class="row" style="margin-top: 20px;">
+        <button onclick="window.location.href='recipes.html'">Back to Recipes</button>
+    </div>
+
+</div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+<script>
+    loadRecipe();
+</script>
+</body>
+</html>

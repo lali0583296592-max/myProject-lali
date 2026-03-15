@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Settings</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Settings</h2>
+
+    <div class="row">
+        <label>Delay between steps (ms):</label>
+        <input type="number" id="delayInput">
+    </div>
+
+    <div class="row">
+        <label>Theme:</label>
+        <select id="themeInput">
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+    </div>
+
+    <div class="row">
+        <button onclick="saveSettings()">Save</button>
+    </div>
+    
+    <div class="row">
+        <button onclick="window.location.href='recipes.html'">Back to Recipes</button>
+    </div>
+</div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+<script>
+    loadSettings();
+</script>
+
+</body>
+</html>
